@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title> Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="player-container">   
+        <!-- Main Player Card -->
+        <div class="player-card">
+            
+            <!-- Header -->
+            <div class="player-header">
+                <div class="now-playing">
+                    <i class="fas fa-music"></i>
+                    <span>NOW PLAYING</span>
+                </div>
+                <div class="player-controls-header">
+                    <button id="shuffleBtn" class="header-btn"><i class="fas fa-random"></i></button>
+                    <button id="repeatBtn" class="header-btn"><i class="fas fa-redo-alt"></i></button>
+                </div>
+            </div>
+
+            <!-- Album Art -->
+            <div class="album-art">
+                <img id="albumArt" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300&h=300&fit=crop" alt="Album Art">
+                <div class="vinyl-effect"></div>
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <h2 id="songTitle">Midnight Dreams</h2>
+                <p id="artistName">Sarah Mitchell</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <span id="currentTime" class="time">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                    <input type="range" id="progressSlider" class="progress-slider" value="0" min="0" max="100" step="0.1">
+                </div>
+                <span id="duration" class="time">0:00</span>
+            </div>
+
+            <!-- Main Controls -->
+            <div class="main-controls">
+                <button id="prevBtn" class="control-btn">
+                    <i class="fas fa-backward-step"></i>
+                </button>
+                <button id="playBtn" class="control-btn play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button id="nextBtn" class="control-btn">
+                    <i class="fas fa-forward-step"></i>
+                </button>
+            </div>
+
+            <!-- Volume Control with Fill Effect -->
+            <div class="volume-container">
+                <i class="fas fa-volume-down"></i>
+                <div class="volume-wrapper">
+                    <div class="volume-fill" id="volumeFill"></div>
+                    <input type="range" id="volumeSlider" class="volume-slider" value="70" min="0" max="100">
+                </div>
+                <i class="fas fa-volume-up"></i>
+            </div>
+
+            <!-- Playlist -->
+            <div class="playlist-section">
+                <div class="playlist-header">
+                    <i class="fas fa-list-ul"></i>
+                    <span>PLAYLIST</span>
+                    <span id="playlistCount" class="playlist-count">0 songs</span>
+                </div>
+                <div class="playlist" id="playlist">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

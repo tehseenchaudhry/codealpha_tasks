@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+     <!-- HEADER SECTION   -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                Image<span>Verse</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU  -->
+    <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!--   HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg"></div> 
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Discover <span>Stunning</span> Images</h1>
+            <p>High-quality royalty-free images . Free for everyone</p>
+            <button class="hero-btn" id="exploreBtn">Explore Gallery <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- FEATURED CATEGORIES -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular <span>Categories</span></h2>
+                <p>Most searched and loved collections</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card" data-category="nature">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/257532/pexels-photo-257532.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Nature">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-tree"></i>
+                        <h3>Nature</h3>
+                        <p>5+ images</p>
+                    </div>
+                </div>
+                <div class="featured-card" data-category="animal">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/247502/pexels-photo-247502.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Animals">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-paw"></i>
+                        <h3>Animals</h3>
+                        <p>5+ images</p>
+                    </div>
+                </div>
+                <div class="featured-card" data-category="city">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="City">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-city"></i>
+                        <h3>City</h3>
+                        <p>4+ images</p>
+                    </div>
+                </div>
+                <div class="featured-card" data-category="car">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Cars">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-car"></i>
+                        <h3>Cars</h3>
+                        <p>4+ images</p>
+                    </div>
+                </div>
+                <div class="featured-card" data-category="smart watch">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Smart Watch">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-clock"></i>
+                        <h3>Smart Watch</h3>
+                        <p>4+ images</p>
+                    </div>
+                </div>
+                <div class="featured-card" data-category="people">
+                    <div class="featured-img">
+                        <img src="https://images.pexels.com/photos/35537/child-children-girl-happy.jpg?auto=compress&cs=tinysrgb&w=500"
+                            alt="People">
+                    </div>
+                    <div class="featured-overlay">
+                        <i class="fas fa-users"></i>
+                        <h3>People</h3>
+                        <p>4+ images</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- GALLERY + SEARCH + FILTERS   -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Find Your <span>Perfect Image</span></h2>
+            </div>
+
+            <!-- SEARCH BAR-->
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search images... (lion, watch, city, car, nature)">
+                    <button id="clearSearchBtn"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+
+            <!-- FILTER BUTTONS  -->
+            <div class="filter-wrapper">
+                <div class="filters" id="filterBar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="nature"> Nature</button>
+                    <button class="filter-btn" data-filter="smart watch"> Smart Watch</button>
+                    <button class="filter-btn" data-filter="animal"> Animal</button>
+                    <button class="filter-btn" data-filter="people"> People</button>
+                    <button class="filter-btn" data-filter="city"> City</button>
+                    <button class="filter-btn" data-filter="car"> Car</button>
+                </div>
+            </div>
+
+            <!-- GALLERY GRID -->
+            <div class="gallery-header">
+                <h2>Featured <span>Gallery</span></h2>
+            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+            <div id="noResultsMsg" class="no-results"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2025 ImageVerse — Made with <i class="fas fa-heart"></i> for creators</p>
+        </div>
+        <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="#">Gallery</a>
+            <a href="#">Categories</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+
+    <!--  LIGHTBOX MODAL  -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="close-lightbox" id="closeLightboxBtn"><i class="fas fa-times"></i></button>
+            <button class="nav-btn prev-btn" id="prevLightBtn"><i class="fas fa-chevron-left"></i></button>
+            <img class="lightbox-img" id="lightboxImg" alt="enlarged view">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+            <button class="nav-btn next-btn" id="nextLightBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
